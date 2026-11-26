@@ -1,0 +1,6 @@
+<!-- Add inside the local rules group in /var/ossec/etc/rules/local_rules.xml. -->
+<rule id="100102" level="5">
+  <decoded_as>pihole-gravity-block</decoded_as>
+  <description>Pi-hole: DNS request blocked by Gravity.</description>
+  <group>pihole,dns,blocked_domain,</group>
+</rule>

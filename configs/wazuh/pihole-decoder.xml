@@ -1,0 +1,6 @@
+<!-- Add to /var/ossec/etc/decoders/local_decoder.xml on the Wazuh Manager. -->
+<decoder name="pihole-gravity-block">
+  <prematch type="pcre2">gravity blocked</prematch>
+  <regex type="pcre2" offset="after_prematch">^\s+(\S+)\s+is\s+(\S+)</regex>
+  <order>url, extra_data</order>
+</decoder>

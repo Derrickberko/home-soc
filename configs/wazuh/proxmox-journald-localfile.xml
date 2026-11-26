@@ -1,0 +1,5 @@
+<!-- Add inside the Wazuh Agent ossec_config on the Proxmox host. -->
+<localfile>
+  <log_format>journald</log_format>
+  <location>journald</location>
+</localfile>

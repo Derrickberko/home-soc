@@ -1,0 +1,5 @@
+<!-- Add inside the Wazuh Agent ossec_config on firstvm. -->
+<localfile>
+  <log_format>json</log_format>
+  <location>/var/log/suricata/eve.json</location>
+</localfile>

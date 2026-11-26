@@ -1,0 +1,14 @@
+<!-- Add inside the local rules group in /var/ossec/etc/rules/local_rules.xml. -->
+<rule id="100100" level="10">
+  <if_sid>80700</if_sid>
+  <field name="audit.key">persistence</field>
+  <description>Security Alert: Persistence-related file activity detected by Auditd.</description>
+  <group>auditd,persistence,</group>
+</rule>
+
+<rule id="100101" level="10">
+  <if_sid>80700</if_sid>
+  <field name="audit.type">ADD_GROUP</field>
+  <description>Security Alert: Linux group added to the system.</description>
+  <group>auditd,account_changes,</group>
+</rule>
